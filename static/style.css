@@ -1,0 +1,18 @@
+:root{--green:#075b45;--felt:#087354;--gold:#e9c46a;--ink:#17231f}
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:var(--ink);font-family:system-ui,-apple-system,sans-serif}
+header{height:58px;background:#102d25;color:white;display:flex;align-items:center;justify-content:space-between;padding:0 18px}
+.brand{font-weight:900;letter-spacing:2px}.panel{background:white;border-radius:18px;padding:22px;max-width:620px;margin:32px auto;box-shadow:0 8px 30px #102d2512}
+h1{margin-top:0}label{display:block;font-weight:700;margin:18px 0 6px}input{font:inherit;padding:13px;border:1px solid #cbd5cf;border-radius:10px;width:100%;min-width:0}
+.actions{display:grid;gap:12px;margin-top:18px}button{border:0;border-radius:12px;padding:14px 18px;background:var(--green);color:white;font-weight:800;font-size:16px;cursor:pointer}.join{display:flex;gap:8px}.join button{white-space:nowrap}.error{color:#b42318;min-height:20px}
+.hidden{display:none!important}.topline{display:flex;justify-content:space-between;gap:10px;padding:12px 16px;font-weight:800;flex-wrap:wrap}
+.table{margin:8px auto;background:radial-gradient(ellipse,var(--felt),#034b39);border:9px solid #754b2d;border-radius:28px;max-width:900px;height:430px;position:relative;color:white;box-shadow:0 12px 28px #0002}
+.seat{position:absolute;background:#ffffff20;border:1px solid #ffffff50;border-radius:12px;padding:9px 13px;font-weight:700;min-width:110px;text-align:center}
+.seat-top{top:12px;left:50%;transform:translateX(-50%)}.seat-bottom{bottom:12px;left:50%;transform:translateX(-50%)}.seat-left{left:10px;top:50%;transform:translateY(-50%)}.seat-right{right:10px;top:50%;transform:translateY(-50%)}
+.center{position:absolute;inset:85px 130px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px}
+.trick{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;min-height:80px;align-items:center}
+.played{width:52px;height:72px;background:#fff;color:#17231f;border-radius:7px;display:flex;align-items:center;justify-content:center;font-weight:900;box-shadow:0 3px 8px #0004}
+.red{color:#c62828}.controls{max-width:900px;margin:12px auto;padding:12px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.controls button{padding:10px 14px}
+.hand-wrap{max-width:1000px;margin:12px auto;padding:0 12px 24px}.hand-title{font-weight:900;margin:12px 0}.hand{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.card{background:#fff;border:1px solid #d5d9d6;border-radius:9px;width:clamp(38px,8vw,68px);height:clamp(66px,13vw,100px);color:#18231f;box-shadow:0 3px 8px #0002;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:clamp(12px,2.4vw,17px);padding:3px}
+.card.red{color:#c62828}.card:active{transform:translateY(-5px)}.card small{font-size:1.35em}
+@media(max-width:600px){.panel{margin:18px 12px;padding:18px}.table{height:350px;border-width:6px;margin:8px 8px}.center{inset:80px 55px}.seat{min-width:75px;font-size:12px;padding:7px}.seat-left{left:4px}.seat-right{right:4px}.played{width:42px;height:60px}.topline{font-size:13px}}
