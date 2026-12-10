@@ -3,5 +3,5 @@ services:
     name: coinche-4-ipad
     runtime: python
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn -k eventlet -w 1 app:app
+    startCommand: python app.py
     plan: free
